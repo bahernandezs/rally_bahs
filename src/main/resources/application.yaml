@@ -1,3 +1,11 @@
 spring:
   application:
     name: RestAPI
+  
+  datasource:
+    url: jdbc:mysql://localhost:3306/crudusers?useSSL=false&serverTimezone=UTC
+    username: app_user
+    password: rally_preparativo1234
+  jpa:
+    hibernate:
+      ddl-auto: update
